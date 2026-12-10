@@ -47,6 +47,4 @@ limit ends the connection with `State::Failed`.
 
 The [example](example/src/main.cpp) starts a loopback server on an ephemeral
 port, sends a greeting, prints the echoed text, and exits. It runs in the
-console and requires neither Chrome nor a public service. Generate the addon
-examples with `Scripts/createAddonExamples.sh`, then build and run
-`AddonsExamples/ofxPocoWebSockets_example` from Xcode or with Make.
+console and requires neither Chrome nor a public service. 
